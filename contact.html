@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Royal Bespoke</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <section id="header">
+        <a href="index.html" class="logo-container">
+            <div class="logo-text">
+                <span class="logo-main">ROYAL</span>
+                <span class="logo-sub">BESPOKE</span>
+            </div>
+        </a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+
+                <li><a class="active" href="contact.html">Contact</a></li>
+                <li><a href="account.html">Account</a></li>
+                <li id="lg-bag"><a href="cart.html"><i class="fa fa-shopping-bag" aria-hidden="true"></i></a></li>
+                <a href="#" id="close"><i class="fa fa-times"></i></a>
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="cart.html"><i class="fa fa-shopping-bag" aria-hidden="true"></i></a>
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </section>
+
+    <section id="page-header" class="contact-header">
+        <div class="page-header-content">
+            <h2>Contact Us</h2>
+            <p>We'd love to hear from you. Let's connect.</p>
+        </div>
+        <div class="page-header-visual">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+    </section>
+
+    <main id="contact-main" class="section-p1">
+        <div class="contact-container">
+            <section class="contact-form-area">
+                <h2>Get in Touch</h2>
+                <p class="form-description">Have questions about our collections or need style advice? Reach out to our fashion consultants.</p>
+
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                        <small class="error-message" aria-live="polite"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                        <small class="error-message" aria-live="polite"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" pattern="\\+?[0-9\\-\\s]+">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject">
+                            <option value="">Select a topic</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="product">Product Information</option>
+                            <option value="sizing">Sizing Help</option>
+                            <option value="order">Order Status</option>
+                            <option value="returns">Returns & Exchanges</option>
+                            <option value="wholesale">Wholesale Inquiry</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" maxlength="500" required placeholder="Tell us about your fashion needs..."></textarea>
+                        <div class="char-count" id="charCount">0 / 500</div>
+                        <small class="error-message" aria-live="polite"></small>
+                    </div>
+
+                    <button type="submit" class="contact-btn">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+
+                    <div id="successMessage" class="success-message" role="status" aria-live="polite"></div>
+                </form>
+            </section>
+
+            <aside class="contact-info">
+                <h3>Contact Information</h3>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <strong>Address</strong>
+                            <p>45 Karoi Road, Street 32, Chinhoyi</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <strong>Phone</strong>
+                            <p><a href="tel:+263716905081">+263 716 905 081</a></p>
+                            <p><a href="tel:+2630781417570">+263 078 141 7570</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <strong>Email</strong>
+                            <p><a href="mailto:info@royalbespoke.com">info@royalbespoke.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <strong>Business Hours</strong>
+                            <p>Monday - Saturday: 10:00 - 18:00</p>
+                            <p>Sunday: 12:00 - 16:00</p>
+                        </div>
+                    </div>
+                </div>
+
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="col">
+            <div class="logo-container">
+                <div class="logo-text">
+                    <span class="logo-main">ROYAL</span>
+                    <span class="logo-sub">BESPOKE</span>
+                </div>
+            </div>
+            <h4>Contact</h4>
+            <p><strong>Address: </strong> 45 Karoi Road, Street 32, Chinhoyi</p>
+            <p><strong>Phone: </strong> +263 716 905 081 /(+263) 078 141 7570</p>
+            <p><strong>Hours: </strong> 10:00 - 18:00, Mon - Sat</p>
+        </div>
+        <div class="col">
+            <h4>About</h4>
+            <a href="about.html">About us </a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="account.html">Sign In</a>
+            <a href="cart.html">View Cart</a>
+          
+        </div>
+    
+        <div class="copyright">
+            <p>© 2025, Royal Bespoke </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Contact Form Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contactForm');
+            const charCount = document.getElementById('charCount');
+            const messageTextarea = document.getElementById('message');
+            const successMessage = document.getElementById('successMessage');
+
+            // Character count for message
+            messageTextarea.addEventListener('input', function() {
+                const length = this.value.length;
+                charCount.textContent = `${length} / 500`;
+
+                if (length > 450) {
+                    charCount.style.color = '#ff6b6b';
+                } else {
+                    charCount.style.color = '#ccc';
+                }
+            });
+
+            // Form validation and submission
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+
+                if (validateForm()) {
+                    // Simulate form submission
+                    successMessage.textContent = 'Thank you for your message! We\'ll get back to you within 24 hours.';
+                    successMessage.style.display = 'block';
+
+                    // Reset form
+                    contactForm.reset();
+                    charCount.textContent = '0 / 500';
+                    charCount.style.color = '#ccc';
+
+                    // Hide success message after 5 seconds
+                    setTimeout(() => {
+                        successMessage.style.display = 'none';
+                    }, 5000);
+                }
+            });
+
+            function validateForm() {
+                let isValid = true;
+                const inputs = contactForm.querySelectorAll('input[required], textarea[required]');
+
+                inputs.forEach(input => {
+                    const errorMessage = input.parentElement.querySelector('.error-message');
+
+                    if (!input.value.trim()) {
+                        errorMessage.textContent = 'This field is required';
+                        input.style.borderColor = '#ff6b6b';
+                        isValid = false;
+                    } else if (input.type === 'email' && !isValidEmail(input.value)) {
+                        errorMessage.textContent = 'Please enter a valid email address';
+                        input.style.borderColor = '#ff6b6b';
+                        isValid = false;
+                    } else {
+                        errorMessage.textContent = '';
+                        input.style.borderColor = 'rgba(255, 255, 255, 0.2)';
+                    }
+                });
+
+                return isValid;
+            }
+
+            function isValidEmail(email) {
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return emailRegex.test(email);
+            }
+
+            // Real-time validation
+            const requiredInputs = contactForm.querySelectorAll('input[required], textarea[required]');
+            requiredInputs.forEach(input => {
+                input.addEventListener('blur', function() {
+                    const errorMessage = this.parentElement.querySelector('.error-message');
+
+                    if (!this.value.trim()) {
+                        errorMessage.textContent = 'This field is required';
+                        this.style.borderColor = '#ff6b6b';
+                    } else if (this.type === 'email' && !isValidEmail(this.value)) {
+                        errorMessage.textContent = 'Please enter a valid email address';
+                        this.style.borderColor = '#ff6b6b';
+                    } else {
+                        errorMessage.textContent = '';
+                        this.style.borderColor = 'rgba(255, 255, 255, 0.2)';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
